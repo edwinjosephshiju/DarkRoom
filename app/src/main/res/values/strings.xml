@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">DarkRoom</string>
+    <string name="tab_workspace">Studio</string>
+    <string name="tab_canvas">Canvas</string>
+    <string name="tab_engine">Engine</string>
+    <string name="action_import_image">Import Image</string>
+    <string name="action_deconstruct">Deconstruct Layers</string>
+    <string name="action_export_psd">Export .PSD</string>
+    <string name="action_export_png">Save PNG</string>
+    <string name="action_share">Share</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+</resources>

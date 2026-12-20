@@ -1,0 +1,6 @@
+{
+  "name": "DarkRoom",
+  "description": "Local Snapdragon NPU image layerizer, background remover, generative eraser, lasso isolate, and multi-layer Photoshop PSD studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
